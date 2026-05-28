@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dynamic Sudoku Solver</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <div class="chat-header">
+            🧩 Sudoku Chat Solver
+        </div>
+
+        <!-- Chat Box -->
+        <div class="chat-box" id="chatBox">
+
+            <div class="bot-message">
+                Welcome! Choose your Sudoku grid size.
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <select id="gridSize">
+
+                <option value="4">
+                    4 x 4
+                </option>
+
+                <option value="9" selected>
+                    9 x 9
+                </option>
+
+            </select>
+
+            <button id="createBtn">
+                Create Grid
+            </button>
+
+        </div>
+
+        <!-- Sudoku Grid -->
+        <div id="sudokuGrid" class="sudoku-grid"></div>
+
+        <!-- Buttons -->
+        <div class="action-buttons">
+
+            <button id="solveBtn">
+                Solve
+            </button>
+
+            <button id="clearBtn">
+                Clear
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
